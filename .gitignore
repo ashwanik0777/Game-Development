@@ -1,0 +1,74 @@
+# ========== UNITY PROJECTS ==========
+# Library, Build, Logs directories for all Unity projects
+Game_2/Library/
+Game_2/Logs/
+Game_2/Temp/
+Game_2/obj/
+Game_2/Builds/
+Game_2/UserSettings/
+Game_2/MemoryCaptures/
+Game_2/Recordings/
+
+gbu_1/Library/
+gbu_1/Logs/
+gbu_1/Temp/
+gbu_1/obj/
+gbu_1/Builds/
+gbu_1/UserSettings/
+gbu_1/MemoryCaptures/
+gbu_1/Recordings/
+
+new/Library/
+new/Logs/
+new/Temp/
+new/obj/
+new/Builds/
+new/UserSettings/
+new/MemoryCaptures/
+new/Recordings/
+
+# General Unity ignore patterns
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.log
+*.apk
+*.unitypackage
+*.app
+
+# ========== NODE.JS / REACT / CONVERSION-BOT ==========
+conversion-bot/node_modules/
+conversion-bot/dist/
+conversion-bot/build/
+conversion-bot/.env.local
+conversion-bot/.env.*.local
+conversion-bot/npm-debug.log*
+conversion-bot/yarn-error.log*
+conversion-bot/*.tsbuildinfo
+
+# ========== GENERAL ==========
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# OS-specific
+.env
+.env.local
